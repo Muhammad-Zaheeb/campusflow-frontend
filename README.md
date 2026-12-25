@@ -136,4 +136,4 @@ Without a `.env.local`, the app uses the live API on Render.
 ## Author
 
 **Muhammad Zaheeb**, BSCS student at FAST-NUCES
-[GitHub](https://github.com/Muhammad-Zaheeb) · [LinkedIn](https://www.linkedin.com/in/zaheeb-qureshi-22814b190/)
+[Portfolio](https://muhammad-zaheeb.github.io) · [GitHub](https://github.com/Muhammad-Zaheeb) · [LinkedIn](https://www.linkedin.com/in/zaheeb-qureshi-22814b190/)
